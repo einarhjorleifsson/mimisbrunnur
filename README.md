@@ -34,7 +34,7 @@ Or with DuckDB directly, which fetches only the parts of a file a query needs:
 
 ```sql
 SELECT Survey, count(*) AS hauls
-FROM read_parquet('https://github.com/einarhjorleifsson/mimisbrunnur/releases/download/tables-v2026.10/HH.parquet')
+FROM read_parquet('https://github.com/einarhjorleifsson/mimisbrunnur/releases/download/tables-v2026.12/HH.parquet')
 GROUP BY Survey;
 ```
 
