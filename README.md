@@ -1,11 +1,11 @@
-# Mímisbrunnur
+# M<c3><ad>misbrunnur
 
 Parquet snapshots of ICES DATRAS, the Database of Trawl Surveys, built by the R
 packages [opus](https://github.com/einarhjorleifsson/opus) and
 [obus](https://github.com/einarhjorleifsson/obus) in work package 2 of the EU
 project IMBUS.
 
-*Mímisbrunnur* is Mímir's well in Norse myth: the spring beneath Yggdrasil
+*M<c3><ad>misbrunnur* is M<c3><ad>mir's well in Norse myth: the spring beneath Yggdrasil
 whose water holds wisdom.
 
 This repository holds no code. The data are in its
@@ -15,7 +15,7 @@ per build:
 | Release | Built by | Contents |
 |---|---|---|
 | `raw-vYYYY.MM` | opus | `HH`, `HL`, `CA` and `LT` as the DATRAS web service serves them, with current ICES field names. Each file carries the data dictionary, provenance, sentinel policy, coverage and known-issues registry in its parquet footer. `datras-data-dict.html` is the dictionary rendered. |
-| `tables-vYYYY.MM` | obus | `HH`, `HL` and `CA` with a haul identifier `.id`; the catch tables `HL_length` and `HL_summary`; per-record issue codes `hl_flag` and `hl_flag_code`; the lookups `species`, `length_weight` and `length_type_conversion`. |
+| `tables-vYYYY.MM` | obus | `HH`, `HL` and `CA` with a haul identifier `.id`; the catch tables `HL_length` and `HL_summary`; per-record issue codes `hl_flag` and `hl_flag_code`; the lookups `species`, `length_weight` and `length_type_conversion`; and ICES's own products `CPUEL` (CPUE per length per haul) and `FL` (the FlexFile), as ICES serves them, plus `.id`. |
 
 A raw and a tables release with the same version come from the same build.
 Releases are snapshots: a new build is a new pair, and earlier pairs stay
@@ -53,3 +53,4 @@ Each release states when its data were downloaded.
 This is not an ICES product, and ICES has not reviewed it. The derived tables,
 and any errors in them, are obus's: report them at
 [obus's issues](https://github.com/einarhjorleifsson/obus/issues).
+
